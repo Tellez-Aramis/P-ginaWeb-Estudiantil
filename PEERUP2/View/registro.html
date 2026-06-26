@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Registro — PEERUP</title>
+  <link rel="icon" type="image/x-icon" href="../Images/PEERUPPNG_VERDE.ico"/>
+  <link rel="stylesheet" href="../CSS/styles.css" />
+</head>
+<body>
+  <div class="form-wrap">
+    <a href="../index.html" class="back-link">Regresar</a>
+    <div class="card">
+      <h2>Crear cuenta</h2> 
+      <form action="../Controller/registrar.php" method="POST">
+
+        <div class="field">
+          <label for="nombre">Nombre completo <span class="req">*</span></label>
+          <input type="text" id="nombre" name="nombre" required placeholder="" />
+        </div>
+
+        <div class="field">
+          <label for="correo">Correo electrónico <span class="req">*</span></label>
+          <input type="email" id="correo" name="correo" required placeholder="@alumno.ipn.mx" />
+        </div>
+
+        <div class="field">
+          <label for="password">Contraseña <span class="req">*</span></label>
+          <input type="password" id="password" name="password" required placeholder="Mínimo 8 caracteres" />
+        </div>
+
+        <div class="field">
+          <label for="telefono">Teléfono</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="10 dígitos (opcional)" />
+        </div>
+
+        <div class="field">
+          <label for="rol">Rol</label>
+          <input type="text" id="rol" name="rol" placeholder="Ej. Estudiante (opcional)" />
+        </div>
+
+        <div class="field">
+          <label for="id_c">Carrera <span class="req">*</span></label>
+          <input type="text" id="id_c" name="id_c" required placeholder="Carrera, ej. Informatica" />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;">Crear cuenta</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

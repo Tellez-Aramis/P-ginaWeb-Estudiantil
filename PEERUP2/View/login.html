@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iniciar sesión — PEERUP</title>
+  <link rel="icon" type="image/x-icon" href="../Images/PEERUPPNG_VERDE.ico"/>
+  <link rel="stylesheet" href="../CSS/styles.css" />
+</head>
+<body>
+  <div class="form-wrap">
+    <a href="../index.html" class="back-link">Regresar</a>
+    <div class="card">
+      <h2>Iniciar sesión</h2>
+
+      <!-- Selector de tipo de usuario -->
+      <div class="toggle-group" id="toggle-group">
+        <button class="toggle-btn active" onclick="selectRol('estudiante')">Estudiante</button>
+        <button class="toggle-btn" onclick="selectRol('moderador')">Moderador</button>
+      </div>
+
+      <form action="../Controller/loginprocess.php" method="POST">
+        <input type="hidden" name="tipo_usuario" id="tipo_usuario" value="estudiante" />
+
+        <div class="field">
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" required placeholder="@alumno.ipn.mx" />
+        </div>
+
+        <div class="field">
+          <label for="password">Contraseña</label>
+          <input type="password" id="password" name="password" required placeholder="Tu contraseña" />
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;margin-top:8px;">Entrar</button>
+      </form>
+
+      <p class="switch-link">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+    </div>
+  </div>
+
+  <script>
+    function selectRol(rol) {
+      document.getElementById('tipo_usuario').value = rol;
+      document.querySelectorAll('.toggle-btn').forEach(btn => btn.classList.remove('active'));
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>
