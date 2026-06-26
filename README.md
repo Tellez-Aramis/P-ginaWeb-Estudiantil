@@ -7,3 +7,5 @@ dirigia a la tabla moderadores y verificaba que el usuario tuviera un id de mode
 
 Lo que yo realicé fue hecho Xampp, para manejar la base de datos use PHPMyAdmin, para el Login use PHP para registrar que se pidieron mediante HTML, mas aparte aporte la lógica  de usuarios y
 la normalización de la bases datos.
+
+Dejo el link de la página por si desea verificarlo (es de uso gratuito con el infinityfree) http://peerup.infinityfree.io/
